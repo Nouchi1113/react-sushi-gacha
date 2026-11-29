@@ -2,22 +2,6 @@ import type { SushiItem } from './hamazushi'
 
 export const sushiro: SushiItem[] = [
   {
-    "name": "ジャンボとろサーモン",
-    "price": 120,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "びん長ねぎとろ包み",
-    "price": 130,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
     "name": "えびアボカド",
     "price": 150,
     "genre": "フェア商品",
@@ -34,56 +18,8 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
-    "name": "ジャンボとろサーモン チーズマヨ炙り",
-    "price": 190,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "プチプチ！ジャンボとろサーモン",
-    "price": 190,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
     "name": "生キングサーモン",
     "price": 190,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "とろあじと炙りニシン盛り合わせ",
-    "price": 210,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "濃厚うに包み",
-    "price": 210,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "生本ずわい蟹",
-    "price": 230,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "炙り本ずわい蟹",
-    "price": 250,
     "genre": "フェア商品",
     "area": [
       "全国"
@@ -98,56 +34,8 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
-    "name": "かに身の天ぷらにぎり",
-    "price": 290,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "牡蠣フライにぎり タルタルのせ",
-    "price": 290,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
     "name": "国産ほたて貝柱食べ比べ",
     "price": 370,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "濃厚うにまぜそば",
-    "price": 510,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "ディップ IN ポテト 明太子チーズソース",
-    "price": 260,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "ディップ IN ポテト バジルチーズソース",
-    "price": 260,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "かにクリーミーコロッケ",
-    "price": 250,
     "genre": "フェア商品",
     "area": [
       "全国"

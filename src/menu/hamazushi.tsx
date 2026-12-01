@@ -7,7 +7,7 @@ export interface SushiItem {
 
 export const hamazushi: SushiItem[] = [
   {
-    "name": "あぶらがれい",
+    "name": "厳選まぐろ中とろ",
     "price": 110,
     "genre": "期間限定",
     "area": [
@@ -15,7 +15,7 @@ export const hamazushi: SushiItem[] = [
     ]
   },
   {
-    "name": "炙りあぶらがれいゆず塩",
+    "name": "炙り厳選まぐろ中とろゆず塩",
     "price": 110,
     "genre": "期間限定",
     "area": [
@@ -23,7 +23,7 @@ export const hamazushi: SushiItem[] = [
     ]
   },
   {
-    "name": "国産まいたけの天ぷら握り",
+    "name": "鴨つくね軍艦",
     "price": 110,
     "genre": "期間限定",
     "area": [
@@ -55,7 +55,7 @@ export const hamazushi: SushiItem[] = [
     ]
   },
   {
-    "name": "北海道噴火湾産大粒ほたて",
+    "name": "国産真ふぐ",
     "price": 176,
     "genre": "期間限定",
     "area": [
@@ -63,7 +63,7 @@ export const hamazushi: SushiItem[] = [
     ]
   },
   {
-    "name": "炙り北海道噴火湾産大粒ほたて焦がし醤油",
+    "name": "国産真ふぐの天ぷら握り",
     "price": 176,
     "genre": "期間限定",
     "area": [
@@ -71,7 +71,7 @@ export const hamazushi: SushiItem[] = [
     ]
   },
   {
-    "name": "北海道産さんま",
+    "name": "いぶりがっこクリームチーズ軍艦",
     "price": 176,
     "genre": "期間限定",
     "area": [
@@ -79,7 +79,7 @@ export const hamazushi: SushiItem[] = [
     ]
   },
   {
-    "name": "炙り北海道産さんま塩レモン",
+    "name": "北海道水揚げ大切り青そい",
     "price": 176,
     "genre": "期間限定",
     "area": [
@@ -87,7 +87,7 @@ export const hamazushi: SushiItem[] = [
     ]
   },
   {
-    "name": "えび天握りシャキシャキ葱チリソース",
+    "name": "炙り北海道水揚げ大切り青そい",
     "price": 176,
     "genre": "期間限定",
     "area": [
@@ -95,39 +95,7 @@ export const hamazushi: SushiItem[] = [
     ]
   },
   {
-    "name": "いか天握りシャキシャキ葱チリソース",
-    "price": 176,
-    "genre": "期間限定",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "厳選まぐろ中とろ",
-    "price": 176,
-    "genre": "期間限定",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "炙り厳選まぐろ中とろゆず塩",
-    "price": 176,
-    "genre": "期間限定",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "特製漬け中とろ",
-    "price": 176,
-    "genre": "期間限定",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "炙り大切りのどぐろ",
+    "name": "真鱈白子軍艦（ぽん酢ジュレのせ）",
     "price": 231,
     "genre": "期間限定",
     "area": [
@@ -135,39 +103,15 @@ export const hamazushi: SushiItem[] = [
     ]
   },
   {
-    "name": "大えびフライ握り",
-    "price": 319,
+    "name": "中とろ三種盛り",
+    "price": 290319,
     "genre": "期間限定",
     "area": [
       "全国"
     ]
   },
   {
-    "name": "大えびフライ握り（タルタルソース）",
-    "price": 319,
-    "genre": "期間限定",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "大えびフライ握り（お好みソース）",
-    "price": 319,
-    "genre": "期間限定",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "重ね厳選まぐろ中とろ",
-    "price": 319,
-    "genre": "期間限定",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "炙り重ね厳選まぐろ中とろゆず塩",
+    "name": "柴山港・浜坂港水揚げ甘えび",
     "price": 319,
     "genre": "期間限定",
     "area": [
@@ -215,8 +159,16 @@ export const hamazushi: SushiItem[] = [
     ]
   },
   {
-    "name": "五目中華茶碗蒸し",
-    "price": 319,
+    "name": "鴨うどんつくね入り",
+    "price": 473,
+    "genre": "期間限定",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "鴨そばつくね入り",
+    "price": 473,
     "genre": "期間限定",
     "area": [
       "全国"
@@ -239,7 +191,15 @@ export const hamazushi: SushiItem[] = [
     ]
   },
   {
-    "name": "おつまみチーズ餃子",
+    "name": "たっぷり穴子とクリームチーズの湯葉巻き",
+    "price": 319,
+    "genre": "期間限定",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "いかとんびの唐揚げ",
     "price": 297,
     "genre": "期間限定",
     "area": [
@@ -247,8 +207,8 @@ export const hamazushi: SushiItem[] = [
     ]
   },
   {
-    "name": "おつまみチーズ餃子メープルソースがけ",
-    "price": 297,
+    "name": "濃厚チョコレートパルフェ～とろ生食感～",
+    "price": 473,
     "genre": "期間限定",
     "area": [
       "全国"
@@ -271,8 +231,8 @@ export const hamazushi: SushiItem[] = [
     ]
   },
   {
-    "name": "純米酒 晴雲",
-    "price": 924,
+    "name": "あだたら吟醸　奥の松",
+    "price": 935,
     "genre": "期間限定",
     "area": [
       "全国"
@@ -1015,7 +975,7 @@ export const hamazushi: SushiItem[] = [
     ]
   },
   {
-    "name": "活〆はまち",
+    "name": "活〆ぶり",
     "price": 176,
     "genre": "贅沢握り・三種盛り",
     "area": [
@@ -1023,7 +983,7 @@ export const hamazushi: SushiItem[] = [
     ]
   },
   {
-    "name": "炙りはまちゆず塩",
+    "name": "炙りぶりゆず塩",
     "price": 176,
     "genre": "贅沢握り・三種盛り",
     "area": [
@@ -1399,14 +1359,6 @@ export const hamazushi: SushiItem[] = [
     ]
   },
   {
-    "name": "とろ三種盛り中とろ・とろびんちょう・大とろサーモン",
-    "price": 319,
-    "genre": "贅沢握り・三種盛り",
-    "area": [
-      "全国"
-    ]
-  },
-  {
     "name": "とろネバ三種盛りまぐろたたき軍艦・納豆・いかオクラ",
     "price": 176,
     "genre": "贅沢握り・三種盛り",
@@ -1418,22 +1370,6 @@ export const hamazushi: SushiItem[] = [
     "name": "サラダ軍艦三種盛りシーフード・コーン・ツナ",
     "price": 176,
     "genre": "贅沢握り・三種盛り",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "厳選まぐろ中とろ食べ比べ（中とろ・炙りゆず塩）",
-    "price": 319,
-    "genre": "至福の一貫",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "厳選まぐろ中とろ食べ比べ（中とろ・レアステーキ）",
-    "price": 319,
-    "genre": "至福の一貫",
     "area": [
       "全国"
     ]
@@ -1625,14 +1561,6 @@ export const hamazushi: SushiItem[] = [
   {
     "name": "はま寿司のまぐろ南蛮",
     "price": 297,
-    "genre": "サイドメニュー",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "なんこつのから揚げ",
-    "price": 319,
     "genre": "サイドメニュー",
     "area": [
       "全国"
@@ -1873,14 +1801,6 @@ export const hamazushi: SushiItem[] = [
   {
     "name": "コーヒーゼリー",
     "price": 143,
-    "genre": "デザート・ドリンク",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "チョコとバニラのはまパルフェ",
-    "price": 429,
     "genre": "デザート・ドリンク",
     "area": [
       "全国"
@@ -2434,6 +2354,33 @@ export const hamazushi: SushiItem[] = [
       "四国",
       "九州",
       "沖縄"
+    ]
+  },
+  {
+    "name": "大えびフライ握り",
+    "price": 319,
+    "genre": "地域限定",
+    "area": [
+      "北海道",
+      "東海"
+    ]
+  },
+  {
+    "name": "大えびフライ握り（タルタルソース）",
+    "price": 319,
+    "genre": "地域限定",
+    "area": [
+      "北海道",
+      "東海"
+    ]
+  },
+  {
+    "name": "大えびフライ握り（お好みソース）",
+    "price": 319,
+    "genre": "地域限定",
+    "area": [
+      "北海道",
+      "東海"
     ]
   },
   {

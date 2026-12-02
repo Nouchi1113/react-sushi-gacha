@@ -2,6 +2,46 @@ import type { SushiItem } from './hamazushi'
 
 export const sushiro: SushiItem[] = [
   {
+    "name": "50％増量！ねぎまぐろ軍艦",
+    "price": 120,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "50％増量！サーモン",
+    "price": 120,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "瀬戸内産 生しらす包み",
+    "price": 130,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "50％増量！かに風サラダ軍艦",
+    "price": 130,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "50％増量！コーン軍艦",
+    "price": 130,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
     "name": "えびアボカド",
     "price": 150,
     "genre": "フェア商品",
@@ -10,8 +50,24 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
-    "name": "こだわりハンバーグにぎり",
-    "price": 170,
+    "name": "ミニえび天にぎり 3尾のせ",
+    "price": 150,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "平日ランチ限定価格！鉄火巻",
+    "price": 160,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "柚子かつお醤油 漬けまぐろハラモ",
+    "price": 190,
     "genre": "フェア商品",
     "area": [
       "全国"
@@ -26,6 +82,46 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
+    "name": "活〆ぶりとろ",
+    "price": 190,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "藻塩炭焼のサバたたき",
+    "price": 190,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "スシロー海鮮巻き重ね(冬)",
+    "price": 190,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "人気3貫盛り(まぐろ・いか・えび)",
+    "price": 210,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "通な3貫盛り(カツオタタキ・サバ・ホッキ貝)",
+    "price": 210,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
     "name": "とろ生キングサーモン",
     "price": 270,
     "genre": "フェア商品",
@@ -34,8 +130,56 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
+    "name": "北海道産 つぶ貝",
+    "price": 270,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "のどぐろ炙り食べ比べ",
+    "price": 290,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
     "name": "国産ほたて貝柱食べ比べ",
     "price": 370,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "とらふぐ創作4種盛り",
+    "price": 10,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "とろとろ濃厚鶏ラーメン",
+    "price": 520,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "コク旨しょうゆ 鎌倉からあげ",
+    "price": 420,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "カリッと揚げた かりんとう饅頭",
+    "price": 240,
     "genre": "フェア商品",
     "area": [
       "全国"
@@ -115,14 +259,6 @@ export const sushiro: SushiItem[] = [
   },
   {
     "name": "炭焼きかつおたたき",
-    "price": 130,
-    "genre": "にぎり",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "サーモン",
     "price": 130,
     "genre": "にぎり",
     "area": [
@@ -218,14 +354,6 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
-    "name": "甘えび",
-    "price": 150,
-    "genre": "にぎり",
-    "area": [
-      "全国"
-    ]
-  },
-  {
     "name": "炙り赤えび塩レモン",
     "price": 150,
     "genre": "にぎり",
@@ -243,14 +371,6 @@ export const sushiro: SushiItem[] = [
   },
   {
     "name": "えび バジルマヨチーズ炙り",
-    "price": 150,
-    "genre": "にぎり",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "コウイカ",
     "price": 150,
     "genre": "にぎり",
     "area": [
@@ -306,14 +426,6 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
-    "name": "かつおたたきわさびマヨ 香味野菜",
-    "price": 160,
-    "genre": "にぎり",
-    "area": [
-      "全国"
-    ]
-  },
-  {
     "name": "炙りサーモンバター醤油",
     "price": 160,
     "genre": "にぎり",
@@ -338,47 +450,7 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
-    "name": "えびわさびマヨ レモンのせ",
-    "price": 160,
-    "genre": "にぎり",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "えび天にぎり",
-    "price": 160,
-    "genre": "にぎり",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "生ハムわさびマヨ 香味野菜のせ",
-    "price": 160,
-    "genre": "にぎり",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "活〆はまち",
-    "price": 170,
-    "genre": "にぎり",
-    "area": [
-      "全国"
-    ]
-  },
-  {
     "name": "サーモンのサラダ寿司",
-    "price": 170,
-    "genre": "にぎり",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "グリルチキンチーズマヨ炙り",
     "price": 170,
     "genre": "にぎり",
     "area": [
@@ -402,8 +474,56 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
+    "name": "〆さば",
+    "price": 180,
+    "genre": "にぎり",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "〆さば(ごま・ネギ)",
+    "price": 180,
+    "genre": "にぎり",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "甘えび",
+    "price": 180,
+    "genre": "にぎり",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "コウイカ",
+    "price": 180,
+    "genre": "にぎり",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "グリルチキンチーズマヨ炙り",
+    "price": 180,
+    "genre": "にぎり",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "こだわりハンバーグにぎり",
+    "price": 180,
+    "genre": "にぎり",
+    "area": [
+      "全国"
+    ]
+  },
+  {
     "name": "こだわりチーズハンバーグにぎり",
-    "price": 170,
+    "price": 180,
     "genre": "にぎり",
     "area": [
       "全国"
@@ -418,7 +538,7 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
-    "name": "厳選まぐろ赤身 煮切り醤油漬け",
+    "name": "柚子かつお醤油 漬け厳選まぐろ赤身",
     "price": 190,
     "genre": "にぎり",
     "area": [
@@ -450,23 +570,15 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
-    "name": "サーモンアボカド",
-    "price": 190,
-    "genre": "にぎり",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "サーモン バジルモッツァレラ",
-    "price": 190,
-    "genre": "にぎり",
-    "area": [
-      "全国"
-    ]
-  },
-  {
     "name": "マーラー風サーモン揚げネギ添え",
+    "price": 190,
+    "genre": "にぎり",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "活〆寒ぶり",
     "price": 190,
     "genre": "にぎり",
     "area": [
@@ -562,7 +674,23 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
+    "name": "サーモンアボカド",
+    "price": 210,
+    "genre": "にぎり",
+    "area": [
+      "全国"
+    ]
+  },
+  {
     "name": "サーモン チーズマヨ炙り",
+    "price": 210,
+    "genre": "にぎり",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "サーモン バジルモッツァレラ",
     "price": 210,
     "genre": "にぎり",
     "area": [
@@ -578,6 +706,14 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
+    "name": "塩炙り活〆寒ぶり 1貫",
+    "price": 210,
+    "genre": "にぎり",
+    "area": [
+      "全国"
+    ]
+  },
+  {
     "name": "活〆真鯛",
     "price": 210,
     "genre": "にぎり",
@@ -586,24 +722,16 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
-    "name": "つぶ貝",
-    "price": 230,
+    "name": "柚子かつお醤油 漬け生サーモン",
+    "price": 220,
     "genre": "にぎり",
     "area": [
       "全国"
     ]
   },
   {
-    "name": "つぶ貝食べ比べ",
-    "price": 250,
-    "genre": "にぎり",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "活〆真鯛 煮切り醤油漬け",
-    "price": 270,
+    "name": "柚子かつお醤油 漬け活〆真鯛",
+    "price": 240,
     "genre": "にぎり",
     "area": [
       "全国"
@@ -612,14 +740,6 @@ export const sushiro: SushiItem[] = [
   {
     "name": "炙りまるごと帆立バター醤油",
     "price": 290,
-    "genre": "にぎり",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "漬け活〆真鯛わさびマヨ 香味野菜",
-    "price": 300,
     "genre": "にぎり",
     "area": [
       "全国"
@@ -666,14 +786,6 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
-    "name": "ねぎまぐろ軍艦",
-    "price": 130,
-    "genre": "軍艦・巻物",
-    "area": [
-      "全国"
-    ]
-  },
-  {
     "name": "まぐろとろろ軍艦",
     "price": 130,
     "genre": "軍艦・巻物",
@@ -698,23 +810,7 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
-    "name": "サーモンたたき軍艦",
-    "price": 130,
-    "genre": "軍艦・巻物",
-    "area": [
-      "全国"
-    ]
-  },
-  {
     "name": "アジアン風サーモン軍艦(シラチャーソース)",
-    "price": 130,
-    "genre": "軍艦・巻物",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "天然アイスランド貝 てりマヨ軍艦",
     "price": 130,
     "genre": "軍艦・巻物",
     "area": [
@@ -770,14 +866,6 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
-    "name": "コーン軍艦",
-    "price": 130,
-    "genre": "軍艦・巻物",
-    "area": [
-      "全国"
-    ]
-  },
-  {
     "name": "ツナサラダ軍艦",
     "price": 130,
     "genre": "軍艦・巻物",
@@ -787,14 +875,6 @@ export const sushiro: SushiItem[] = [
   },
   {
     "name": "シーサラダ軍艦",
-    "price": 130,
-    "genre": "軍艦・巻物",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "かに風サラダ軍艦",
     "price": 130,
     "genre": "軍艦・巻物",
     "area": [
@@ -882,6 +962,14 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
+    "name": "真たら白子軍艦",
+    "price": 190,
+    "genre": "軍艦・巻物",
+    "area": [
+      "全国"
+    ]
+  },
+  {
     "name": "鉄火巻",
     "price": 210,
     "genre": "軍艦・巻物",
@@ -946,8 +1034,24 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
+    "name": "九条ねぎと松山あげの味噌汁",
+    "price": 280,
+    "genre": "サイドメニュー",
+    "area": [
+      "全国"
+    ]
+  },
+  {
     "name": "えびレタスサラダ",
     "price": 320,
+    "genre": "サイドメニュー",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "枝豆",
+    "price": 160,
     "genre": "サイドメニュー",
     "area": [
       "全国"
@@ -964,6 +1068,14 @@ export const sushiro: SushiItem[] = [
   {
     "name": "あんかけ茶碗蒸し",
     "price": 300,
+    "genre": "サイドメニュー",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "かに身と柚子のせ あんかけ茶碗蒸し",
+    "price": 310,
     "genre": "サイドメニュー",
     "area": [
       "全国"
@@ -1020,6 +1132,14 @@ export const sushiro: SushiItem[] = [
   {
     "name": "オニオンフライ＆ポテト",
     "price": 350,
+    "genre": "サイドメニュー",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "冬の山海の幸 天ぷら盛り(えび天)",
+    "price": 460,
     "genre": "サイドメニュー",
     "area": [
       "全国"
@@ -1282,14 +1402,6 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
-    "name": "もちっとあったか大学芋風だんご",
-    "price": 180,
-    "genre": "デザート",
-    "area": [
-      "全国"
-    ]
-  },
-  {
     "name": "フローズンマンゴー",
     "price": 180,
     "genre": "デザート",
@@ -1507,7 +1619,7 @@ export const sushiro: SushiItem[] = [
   },
   {
     "name": "特上セット10種(1人前)",
-    "price": 250,
+    "price": 260,
     "genre": "お持ち帰りメニュー",
     "area": [
       "全国"
@@ -1515,7 +1627,7 @@ export const sushiro: SushiItem[] = [
   },
   {
     "name": "特上セット10種(2人前)",
-    "price": 500,
+    "price": 520,
     "genre": "お持ち帰りメニュー",
     "area": [
       "全国"
@@ -1523,46 +1635,14 @@ export const sushiro: SushiItem[] = [
   },
   {
     "name": "特上セット10種(3人前)",
-    "price": 750,
+    "price": 780,
     "genre": "お持ち帰りメニュー",
     "area": [
       "全国"
     ]
   },
   {
-    "name": "特上セット12種(1人前)",
-    "price": 570,
-    "genre": "お持ち帰りメニュー",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "特上セット12種(2人前)",
-    "price": 140,
-    "genre": "お持ち帰りメニュー",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "特上セット12種(3人前)",
-    "price": 710,
-    "genre": "お持ち帰りメニュー",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "スシローセット12種(1人前)",
-    "price": 20,
-    "genre": "お持ち帰りメニュー",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "スシローセット12種(2人前)",
+    "name": "特上セット10種(4人前)",
     "price": 40,
     "genre": "お持ち帰りメニュー",
     "area": [
@@ -1570,8 +1650,48 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
-    "name": "スシローセット12種(3人前)",
+    "name": "特上セット12種(1人前)",
+    "price": 580,
+    "genre": "お持ち帰りメニュー",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "特上セット12種(2人前)",
+    "price": 160,
+    "genre": "お持ち帰りメニュー",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "特上セット12種(3人前)",
+    "price": 740,
+    "genre": "お持ち帰りメニュー",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "スシローセット12種(1人前)",
+    "price": 30,
+    "genre": "お持ち帰りメニュー",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "スシローセット12種(2人前)",
     "price": 60,
+    "genre": "お持ち帰りメニュー",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "スシローセット12種(3人前)",
+    "price": 90,
     "genre": "お持ち帰りメニュー",
     "area": [
       "全国"

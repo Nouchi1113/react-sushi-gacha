@@ -66,14 +66,6 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
-    "name": "柚子かつお醤油 漬けまぐろハラモ",
-    "price": 190,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
     "name": "生キングサーモン",
     "price": 190,
     "genre": "フェア商品",
@@ -538,14 +530,6 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
-    "name": "柚子かつお醤油 漬け厳選まぐろ赤身",
-    "price": 190,
-    "genre": "にぎり",
-    "area": [
-      "全国"
-    ]
-  },
-  {
     "name": "マーラー風かつおたたき揚げネギ添え",
     "price": 190,
     "genre": "にぎり",
@@ -716,14 +700,6 @@ export const sushiro: SushiItem[] = [
   {
     "name": "活〆真鯛",
     "price": 210,
-    "genre": "にぎり",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "柚子かつお醤油 漬け生サーモン",
-    "price": 220,
     "genre": "にぎり",
     "area": [
       "全国"
@@ -981,22 +957,6 @@ export const sushiro: SushiItem[] = [
     "name": "いくら軍艦",
     "price": 270,
     "genre": "軍艦・巻物",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "スシロー 貝塩ラーメン",
-    "price": 480,
-    "genre": "サイドメニュー",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "スシロー 貝塩ラーメン 煮玉子付",
-    "price": 590,
-    "genre": "サイドメニュー",
     "area": [
       "全国"
     ]
@@ -1332,14 +1292,6 @@ export const sushiro: SushiItem[] = [
   {
     "name": "ストロベリーバニラパフェ",
     "price": 360,
-    "genre": "デザート",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "こだわりのシルキーミルクレープメルバ",
-    "price": 310,
     "genre": "デザート",
     "area": [
       "全国"

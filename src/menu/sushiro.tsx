@@ -42,14 +42,6 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
-    "name": "えびアボカド",
-    "price": 150,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
     "name": "ミニえび天にぎり 3尾のせ",
     "price": 150,
     "genre": "フェア商品",
@@ -60,14 +52,6 @@ export const sushiro: SushiItem[] = [
   {
     "name": "平日ランチ限定価格！鉄火巻",
     "price": 160,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "生キングサーモン",
-    "price": 190,
     "genre": "フェア商品",
     "area": [
       "全国"
@@ -108,14 +92,6 @@ export const sushiro: SushiItem[] = [
   {
     "name": "通な3貫盛り(カツオタタキ・サバ・ホッキ貝)",
     "price": 210,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "とろ生キングサーモン",
-    "price": 270,
     "genre": "フェア商品",
     "area": [
       "全国"
@@ -363,6 +339,14 @@ export const sushiro: SushiItem[] = [
   },
   {
     "name": "えび バジルマヨチーズ炙り",
+    "price": 150,
+    "genre": "にぎり",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "えびアボカド",
     "price": 150,
     "genre": "にぎり",
     "area": [

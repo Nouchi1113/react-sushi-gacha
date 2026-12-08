@@ -66,14 +66,6 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
-    "name": "藻塩炭焼のサバたたき",
-    "price": 190,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
     "name": "スシロー海鮮巻き重ね(冬)",
     "price": 190,
     "genre": "フェア商品",

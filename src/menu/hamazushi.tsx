@@ -7,47 +7,7 @@ export interface SushiItem {
 
 export const hamazushi: SushiItem[] = [
   {
-    "name": "厳選まぐろ中とろ",
-    "price": 110,
-    "genre": "期間限定",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "炙り厳選まぐろ中とろゆず塩",
-    "price": 110,
-    "genre": "期間限定",
-    "area": [
-      "全国"
-    ]
-  },
-  {
     "name": "鴨つくね軍艦",
-    "price": 110,
-    "genre": "期間限定",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "広島県産牡蠣のカキフライつつみ",
-    "price": 110,
-    "genre": "期間限定",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "広島県産牡蠣のカキフライつつみ（タルタルソース）",
-    "price": 110,
-    "genre": "期間限定",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "広島県産牡蠣のカキフライつつみ（お好みソース）",
     "price": 110,
     "genre": "期間限定",
     "area": [
@@ -95,6 +55,30 @@ export const hamazushi: SushiItem[] = [
     ]
   },
   {
+    "name": "厳選まぐろ中とろ",
+    "price": 176,
+    "genre": "期間限定",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "炙り厳選まぐろ中とろゆず塩",
+    "price": 176,
+    "genre": "期間限定",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "特製漬け中とろ",
+    "price": 176,
+    "genre": "期間限定",
+    "area": [
+      "全国"
+    ]
+  },
+  {
     "name": "真鱈白子軍艦（ぽん酢ジュレのせ）",
     "price": 231,
     "genre": "期間限定",
@@ -103,15 +87,15 @@ export const hamazushi: SushiItem[] = [
     ]
   },
   {
-    "name": "中とろ三種盛り",
-    "price": 290319,
+    "name": "重ね厳選まぐろ中とろ",
+    "price": 319,
     "genre": "期間限定",
     "area": [
       "全国"
     ]
   },
   {
-    "name": "柴山港・浜坂港水揚げ甘えび",
+    "name": "炙り重ね厳選まぐろ中とろゆず塩",
     "price": 319,
     "genre": "期間限定",
     "area": [
@@ -169,22 +153,6 @@ export const hamazushi: SushiItem[] = [
   {
     "name": "鴨そばつくね入り",
     "price": 473,
-    "genre": "期間限定",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "広島県産牡蠣のカキフライ3個（タルタルソース）",
-    "price": 429,
-    "genre": "期間限定",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "広島県産牡蠣のカキフライ3個（お好みソース）",
-    "price": 429,
     "genre": "期間限定",
     "area": [
       "全国"
@@ -1359,6 +1327,14 @@ export const hamazushi: SushiItem[] = [
     ]
   },
   {
+    "name": "とろ三種盛り中とろ・とろびんちょう・大とろサーモン",
+    "price": 319,
+    "genre": "贅沢握り・三種盛り",
+    "area": [
+      "全国"
+    ]
+  },
+  {
     "name": "とろネバ三種盛りまぐろたたき軍艦・納豆・いかオクラ",
     "price": 176,
     "genre": "贅沢握り・三種盛り",
@@ -1370,6 +1346,22 @@ export const hamazushi: SushiItem[] = [
     "name": "サラダ軍艦三種盛りシーフード・コーン・ツナ",
     "price": 176,
     "genre": "贅沢握り・三種盛り",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "厳選まぐろ中とろ食べ比べ（中とろ・炙りゆず塩）",
+    "price": 319,
+    "genre": "至福の一貫",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "厳選まぐろ中とろ食べ比べ（中とろ・レアステーキ）",
+    "price": 319,
+    "genre": "至福の一貫",
     "area": [
       "全国"
     ]

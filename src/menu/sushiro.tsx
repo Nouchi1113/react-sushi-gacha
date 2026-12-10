@@ -506,6 +506,14 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
+    "name": "生サーモン",
+    "price": 190,
+    "genre": "にぎり",
+    "area": [
+      "全国"
+    ]
+  },
+  {
     "name": "焼とろサーモン",
     "price": 190,
     "genre": "にぎり",
@@ -668,6 +676,14 @@ export const sushiro: SushiItem[] = [
   {
     "name": "活〆真鯛",
     "price": 210,
+    "genre": "にぎり",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "柚子かつお醤油 漬け生サーモン",
+    "price": 220,
     "genre": "にぎり",
     "area": [
       "全国"
@@ -868,6 +884,14 @@ export const sushiro: SushiItem[] = [
   {
     "name": "本ずわい蟹包み",
     "price": 150,
+    "genre": "軍艦・巻物",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "海老フライ アボカドロール",
+    "price": 160,
     "genre": "軍艦・巻物",
     "area": [
       "全国"

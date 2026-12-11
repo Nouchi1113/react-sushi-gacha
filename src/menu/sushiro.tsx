@@ -10,14 +10,6 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
-    "name": "50％増量！サーモン",
-    "price": 120,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
     "name": "瀬戸内産 生しらす包み",
     "price": 130,
     "genre": "フェア商品",
@@ -100,14 +92,6 @@ export const sushiro: SushiItem[] = [
   {
     "name": "国産ほたて貝柱食べ比べ",
     "price": 370,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "とらふぐ創作4種盛り",
-    "price": 10,
     "genre": "フェア商品",
     "area": [
       "全国"

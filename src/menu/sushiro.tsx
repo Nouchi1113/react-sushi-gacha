@@ -2,31 +2,7 @@ import type { SushiItem } from './hamazushi'
 
 export const sushiro: SushiItem[] = [
   {
-    "name": "50％増量！ねぎまぐろ軍艦",
-    "price": 120,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
     "name": "瀬戸内産 生しらす包み",
-    "price": 130,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "50％増量！かに風サラダ軍艦",
-    "price": 130,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "50％増量！コーン軍艦",
     "price": 130,
     "genre": "フェア商品",
     "area": [
@@ -43,14 +19,6 @@ export const sushiro: SushiItem[] = [
   },
   {
     "name": "活〆ぶりとろ",
-    "price": 190,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "スシロー海鮮巻き重ね(冬)",
     "price": 190,
     "genre": "フェア商品",
     "area": [
@@ -730,6 +698,14 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
+    "name": "ねぎまぐろ軍艦",
+    "price": 130,
+    "genre": "軍艦・巻物",
+    "area": [
+      "全国"
+    ]
+  },
+  {
     "name": "まぐろとろろ軍艦",
     "price": 130,
     "genre": "軍艦・巻物",
@@ -810,6 +786,14 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
+    "name": "コーン軍艦",
+    "price": 130,
+    "genre": "軍艦・巻物",
+    "area": [
+      "全国"
+    ]
+  },
+  {
     "name": "ツナサラダ軍艦",
     "price": 130,
     "genre": "軍艦・巻物",
@@ -819,6 +803,14 @@ export const sushiro: SushiItem[] = [
   },
   {
     "name": "シーサラダ軍艦",
+    "price": 130,
+    "genre": "軍艦・巻物",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "かに風サラダ軍艦",
     "price": 130,
     "genre": "軍艦・巻物",
     "area": [
@@ -915,6 +907,14 @@ export const sushiro: SushiItem[] = [
   },
   {
     "name": "真たら白子軍艦",
+    "price": 190,
+    "genre": "軍艦・巻物",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "スシロー海鮮巻き重ね(冬)",
     "price": 190,
     "genre": "軍艦・巻物",
     "area": [

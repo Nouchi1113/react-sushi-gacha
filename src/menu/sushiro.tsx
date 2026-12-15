@@ -2,6 +2,14 @@ import type { SushiItem } from './hamazushi'
 
 export const sushiro: SushiItem[] = [
   {
+    "name": "あわび1貫",
+    "price": 120,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
     "name": "瀬戸内産 生しらす包み",
     "price": 130,
     "genre": "フェア商品",
@@ -18,8 +26,56 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
+    "name": "生本ずわい蟹",
+    "price": 160,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "半額！特ネタ大とろ",
+    "price": 185,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
     "name": "活〆ぶりとろ",
     "price": 190,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "九州産 そでいか",
+    "price": 190,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "真たら白子軍艦",
+    "price": 190,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "あん肝軍艦",
+    "price": 190,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "真鱈天ぷらにぎり タルタルのせ",
+    "price": 210,
     "genre": "フェア商品",
     "area": [
       "全国"
@@ -34,8 +90,8 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
-    "name": "通な3貫盛り(カツオタタキ・サバ・ホッキ貝)",
-    "price": 210,
+    "name": "九州産 真だこ梅肉のせ",
+    "price": 270,
     "genre": "フェア商品",
     "area": [
       "全国"
@@ -58,8 +114,32 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
+    "name": "天然キンキの炙り食べ比べ",
+    "price": 370,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
     "name": "国産ほたて貝柱食べ比べ",
     "price": 370,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "天然本鮪7貫盛り",
+    "price": 310,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "沖縄風 貝の旨みラーメン",
+    "price": 510,
     "genre": "フェア商品",
     "area": [
       "全国"
@@ -74,8 +154,16 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
-    "name": "コク旨しょうゆ 鎌倉からあげ",
-    "price": 420,
+    "name": "カリカリ！骨付きフライドチキン",
+    "price": 280,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "まるでツリーなピスタチオモンブラン",
+    "price": 390,
     "genre": "フェア商品",
     "area": [
       "全国"
@@ -84,6 +172,46 @@ export const sushiro: SushiItem[] = [
   {
     "name": "カリッと揚げた かりんとう饅頭",
     "price": 240,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "果肉そのまマンゴーアイスバー",
+    "price": 200,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "濃密ソルティナッツショコラパフェ",
+    "price": 620,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "贅沢ショコラムースブラウニーケーキ",
+    "price": 490,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "塩キャラメルショコラカタラーナ",
+    "price": 420,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "まぜまぜ！ プレミアムショコラッペ",
+    "price": 490,
     "genre": "フェア商品",
     "area": [
       "全国"
@@ -122,7 +250,7 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
-    "name": "第2弾 可哀想に！コラボマスコット付き ペプシコーラ",
+    "name": "第3弾 可哀想に！コラボマスコット付き ペプシコーラ",
     "price": 410,
     "genre": "フェア商品",
     "area": [
@@ -130,7 +258,7 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
-    "name": "第2弾 可哀想に！コラボマスコット付き ポップメロンソーダ",
+    "name": "第3弾 可哀想に！コラボマスコット付き ポップメロンソーダ",
     "price": 410,
     "genre": "フェア商品",
     "area": [
@@ -138,7 +266,7 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
-    "name": "第2弾 可哀想に！コラボマスコット付き ホワイトウォーター",
+    "name": "第3弾 可哀想に！コラボマスコット付き ホワイトウォーター",
     "price": 410,
     "genre": "フェア商品",
     "area": [
@@ -146,7 +274,7 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
-    "name": "第2弾 可哀想に！コラボマスコット付き ホワイトソーダ",
+    "name": "第3弾 可哀想に！コラボマスコット付き ホワイトソーダ",
     "price": 410,
     "genre": "フェア商品",
     "area": [
@@ -154,7 +282,7 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
-    "name": "第2弾 可哀想に！コラボマスコット付き ウーロン茶",
+    "name": "第3弾 可哀想に！コラボマスコット付き ウーロン茶",
     "price": 410,
     "genre": "フェア商品",
     "area": [
@@ -323,6 +451,14 @@ export const sushiro: SushiItem[] = [
   },
   {
     "name": "なすの揚げびたしにぎり",
+    "price": 150,
+    "genre": "にぎり",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "豚塩カルビ",
     "price": 150,
     "genre": "にぎり",
     "area": [
@@ -514,6 +650,14 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
+    "name": "天然真あじ",
+    "price": 190,
+    "genre": "にぎり",
+    "area": [
+      "全国"
+    ]
+  },
+  {
     "name": "えんがわ",
     "price": 190,
     "genre": "にぎり",
@@ -539,14 +683,6 @@ export const sushiro: SushiItem[] = [
   },
   {
     "name": "マーラー風えび揚げネギ添え",
-    "price": 190,
-    "genre": "にぎり",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "たこ",
     "price": 190,
     "genre": "にぎり",
     "area": [
@@ -658,22 +794,6 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
-    "name": "特ネタ大とろ",
-    "price": 370,
-    "genre": "にぎり",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "特ネタ大とろ焦がし醤油",
-    "price": 370,
-    "genre": "にぎり",
-    "area": [
-      "全国"
-    ]
-  },
-  {
     "name": "国産ほたて貝柱",
     "price": 370,
     "genre": "にぎり",
@@ -731,6 +851,14 @@ export const sushiro: SushiItem[] = [
   },
   {
     "name": "アジアン風サーモン軍艦(シラチャーソース)",
+    "price": 130,
+    "genre": "軍艦・巻物",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "赤えびマヨ軍艦",
     "price": 130,
     "genre": "軍艦・巻物",
     "area": [
@@ -899,14 +1027,6 @@ export const sushiro: SushiItem[] = [
   },
   {
     "name": "うにいか軍艦",
-    "price": 190,
-    "genre": "軍艦・巻物",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "真たら白子軍艦",
     "price": 190,
     "genre": "軍艦・巻物",
     "area": [
@@ -1323,14 +1443,6 @@ export const sushiro: SushiItem[] = [
   },
   {
     "name": "京都峯嵐堂のわらびもち",
-    "price": 180,
-    "genre": "デザート",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "フローズンマンゴー",
     "price": 180,
     "genre": "デザート",
     "area": [

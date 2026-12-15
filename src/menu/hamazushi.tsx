@@ -15,6 +15,14 @@ export const hamazushi: SushiItem[] = [
     ]
   },
   {
+    "name": "大切り直火焼きびんちょう（大葉にんにく風味）",
+    "price": 110,
+    "genre": "期間限定",
+    "area": [
+      "全国"
+    ]
+  },
+  {
     "name": "国産真ふぐ",
     "price": 176,
     "genre": "期間限定",
@@ -32,22 +40,6 @@ export const hamazushi: SushiItem[] = [
   },
   {
     "name": "いぶりがっこクリームチーズ軍艦",
-    "price": 176,
-    "genre": "期間限定",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "北海道水揚げ大切り青そい",
-    "price": 176,
-    "genre": "期間限定",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "炙り北海道水揚げ大切り青そい",
     "price": 176,
     "genre": "期間限定",
     "area": [
@@ -79,8 +71,32 @@ export const hamazushi: SushiItem[] = [
     ]
   },
   {
+    "name": "北海道噴火湾水揚げ蒸しほたて",
+    "price": 176,
+    "genre": "期間限定",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "炙り北海道噴火湾水揚げほたて焦がし醤油",
+    "price": 176,
+    "genre": "期間限定",
+    "area": [
+      "全国"
+    ]
+  },
+  {
     "name": "真鱈白子軍艦（ぽん酢ジュレのせ）",
     "price": 231,
+    "genre": "期間限定",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "柴山港・浜坂港水揚げ甘えび",
+    "price": 319,
     "genre": "期間限定",
     "area": [
       "全国"
@@ -103,8 +119,16 @@ export const hamazushi: SushiItem[] = [
     ]
   },
   {
-    "name": "一本穴子",
-    "price": 528,
+    "name": "地中海産本鮪大とろ",
+    "price": 319,
+    "genre": "期間限定",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "炙り地中海産本鮪大とろゆず塩",
+    "price": 319,
     "genre": "期間限定",
     "area": [
       "全国"
@@ -161,22 +185,6 @@ export const hamazushi: SushiItem[] = [
   {
     "name": "たっぷり穴子とクリームチーズの湯葉巻き",
     "price": 319,
-    "genre": "期間限定",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "いかとんびの唐揚げ",
-    "price": 297,
-    "genre": "期間限定",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "濃厚チョコレートパルフェ～とろ生食感～",
-    "price": 473,
     "genre": "期間限定",
     "area": [
       "全国"
@@ -1553,6 +1561,14 @@ export const hamazushi: SushiItem[] = [
   {
     "name": "はま寿司のまぐろ南蛮",
     "price": 297,
+    "genre": "サイドメニュー",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "なんこつのから揚げ",
+    "price": 319,
     "genre": "サイドメニュー",
     "area": [
       "全国"

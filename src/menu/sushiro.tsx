@@ -642,7 +642,7 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
-    "name": "天然いわし（ネギ・生姜）",
+    "name": "天然真あじ",
     "price": 190,
     "genre": "にぎり",
     "area": [
@@ -650,7 +650,7 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
-    "name": "天然真あじ",
+    "name": "天然いわし（ネギ・生姜）",
     "price": 190,
     "genre": "にぎり",
     "area": [
@@ -802,16 +802,16 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
-    "name": "じぶんでつくローセット",
-    "price": 600,
+    "name": "ぷちローセット",
+    "price": 700,
     "genre": "にぎり",
     "area": [
       "全国"
     ]
   },
   {
-    "name": "ぷちローセット",
-    "price": 700,
+    "name": "じぶんでつくローセット",
+    "price": 600,
     "genre": "にぎり",
     "area": [
       "全国"

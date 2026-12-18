@@ -98,22 +98,6 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
-    "name": "北海道産 つぶ貝",
-    "price": 270,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "のどぐろ炙り食べ比べ",
-    "price": 290,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
     "name": "天然キンキの炙り食べ比べ",
     "price": 370,
     "genre": "フェア商品",
@@ -499,14 +483,6 @@ export const sushiro: SushiItem[] = [
   },
   {
     "name": "サーモンのサラダ寿司",
-    "price": 170,
-    "genre": "にぎり",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "赤貝",
     "price": 170,
     "genre": "にぎり",
     "area": [

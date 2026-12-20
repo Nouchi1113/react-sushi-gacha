@@ -10,14 +10,6 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
-    "name": "瀬戸内産 生しらす包み",
-    "price": 130,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
     "name": "平日ランチ限定価格！鉄火巻",
     "price": 160,
     "genre": "フェア商品",
@@ -483,6 +475,14 @@ export const sushiro: SushiItem[] = [
   },
   {
     "name": "サーモンのサラダ寿司",
+    "price": 170,
+    "genre": "にぎり",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "赤貝",
     "price": 170,
     "genre": "にぎり",
     "area": [

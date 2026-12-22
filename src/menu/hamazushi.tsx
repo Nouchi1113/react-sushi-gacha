@@ -7,7 +7,7 @@ export interface SushiItem {
 
 export const hamazushi: SushiItem[] = [
   {
-    "name": "鴨つくね軍艦",
+    "name": "炙り豚たん",
     "price": 110,
     "genre": "期間限定",
     "area": [
@@ -15,7 +15,7 @@ export const hamazushi: SushiItem[] = [
     ]
   },
   {
-    "name": "大切り直火焼きびんちょう（大葉にんにく風味）",
+    "name": "広島県産牡蠣のカキフライつつみ",
     "price": 110,
     "genre": "期間限定",
     "area": [
@@ -23,7 +23,23 @@ export const hamazushi: SushiItem[] = [
     ]
   },
   {
-    "name": "国産真ふぐ",
+    "name": "広島県産牡蠣のカキフライつつみ（タルタルソース）",
+    "price": 110,
+    "genre": "期間限定",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "広島県産牡蠣のカキフライつつみ（お好みソース）",
+    "price": 110,
+    "genre": "期間限定",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "あわび",
     "price": 176,
     "genre": "期間限定",
     "area": [
@@ -31,7 +47,7 @@ export const hamazushi: SushiItem[] = [
     ]
   },
   {
-    "name": "国産真ふぐの天ぷら握り",
+    "name": "サーモンネギ味噌焼き",
     "price": 176,
     "genre": "期間限定",
     "area": [
@@ -39,7 +55,7 @@ export const hamazushi: SushiItem[] = [
     ]
   },
   {
-    "name": "いぶりがっこクリームチーズ軍艦",
+    "name": "旨だしたまごネギ味噌焼き",
     "price": 176,
     "genre": "期間限定",
     "area": [
@@ -71,23 +87,7 @@ export const hamazushi: SushiItem[] = [
     ]
   },
   {
-    "name": "北海道噴火湾水揚げ蒸しほたて",
-    "price": 176,
-    "genre": "期間限定",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "炙り北海道噴火湾水揚げほたて焦がし醤油",
-    "price": 176,
-    "genre": "期間限定",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "真鱈白子軍艦（ぽん酢ジュレのせ）",
+    "name": "タラバガニのふんどし",
     "price": 231,
     "genre": "期間限定",
     "area": [
@@ -95,7 +95,31 @@ export const hamazushi: SushiItem[] = [
     ]
   },
   {
-    "name": "柴山港・浜坂港水揚げ甘えび",
+    "name": "数の子",
+    "price": 231,
+    "genre": "期間限定",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "山盛り本鮪中落ちつつみ",
+    "price": 231,
+    "genre": "期間限定",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "しめさばネギ味噌焼き",
+    "price": 231,
+    "genre": "期間限定",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "神戸牛すき焼き風握り",
     "price": 319,
     "genre": "期間限定",
     "area": [
@@ -103,7 +127,7 @@ export const hamazushi: SushiItem[] = [
     ]
   },
   {
-    "name": "重ね厳選まぐろ中とろ",
+    "name": "生本ずわいがに",
     "price": 319,
     "genre": "期間限定",
     "area": [
@@ -111,24 +135,8 @@ export const hamazushi: SushiItem[] = [
     ]
   },
   {
-    "name": "炙り重ね厳選まぐろ中とろゆず塩",
-    "price": 319,
-    "genre": "期間限定",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "地中海産本鮪大とろ",
-    "price": 319,
-    "genre": "期間限定",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "炙り地中海産本鮪大とろゆず塩",
-    "price": 319,
+    "name": "かに三昧",
+    "price": 792,
     "genre": "期間限定",
     "area": [
       "全国"
@@ -167,31 +175,7 @@ export const hamazushi: SushiItem[] = [
     ]
   },
   {
-    "name": "鴨うどんつくね入り",
-    "price": 473,
-    "genre": "期間限定",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "鴨そばつくね入り",
-    "price": 473,
-    "genre": "期間限定",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "たっぷり穴子とクリームチーズの湯葉巻き",
-    "price": 319,
-    "genre": "期間限定",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "蜜芋風パイバニラアイス添え",
+    "name": "贅沢かに茶碗蒸し",
     "price": 363,
     "genre": "期間限定",
     "area": [
@@ -199,8 +183,64 @@ export const hamazushi: SushiItem[] = [
     ]
   },
   {
-    "name": "ティラミスモンブラン",
+    "name": "広島県産牡蠣のカキフライ3個（タルタルソース）",
+    "price": 429,
+    "genre": "期間限定",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "広島県産牡蠣のカキフライ3個（お好みソース）",
+    "price": 429,
+    "genre": "期間限定",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "串カツ3種盛りソース付き",
+    "price": 429,
+    "genre": "期間限定",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "カリカリポテト（カレー味）",
     "price": 297,
+    "genre": "期間限定",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "MEGAカリカリポテト（カレー味）",
+    "price": 473,
+    "genre": "期間限定",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "濃厚チョコレートパルフェ～とろ生食感～",
+    "price": 473,
+    "genre": "期間限定",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "苺のレアチーズケーキ",
+    "price": 297,
+    "genre": "期間限定",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "マシュマロキャラメルラテ",
+    "price": 363,
     "genre": "期間限定",
     "area": [
       "全国"
@@ -312,14 +352,6 @@ export const hamazushi: SushiItem[] = [
   },
   {
     "name": "サーモン山わさび",
-    "price": 110,
-    "genre": "にぎり",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "サーモンつつみ",
     "price": 110,
     "genre": "にぎり",
     "area": [
@@ -1031,14 +1063,6 @@ export const hamazushi: SushiItem[] = [
     ]
   },
   {
-    "name": "赤貝",
-    "price": 176,
-    "genre": "贅沢握り・三種盛り",
-    "area": [
-      "全国"
-    ]
-  },
-  {
     "name": "真だこ",
     "price": 176,
     "genre": "贅沢握り・三種盛り",
@@ -1239,15 +1263,7 @@ export const hamazushi: SushiItem[] = [
     ]
   },
   {
-    "name": "サーモンつつみ(いくらのせ)",
-    "price": 176,
-    "genre": "贅沢握り・三種盛り",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "いくら",
+    "name": "大葉いくら",
     "price": 176,
     "genre": "贅沢握り・三種盛り",
     "area": [
@@ -1256,7 +1272,7 @@ export const hamazushi: SushiItem[] = [
   },
   {
     "name": "とろいくら",
-    "price": 176,
+    "price": 231,
     "genre": "贅沢握り・三種盛り",
     "area": [
       "全国"
@@ -1359,7 +1375,7 @@ export const hamazushi: SushiItem[] = [
     ]
   },
   {
-    "name": "厳選まぐろ中とろ食べ比べ（中とろ・炙りゆず塩）",
+    "name": "いくら",
     "price": 319,
     "genre": "至福の一貫",
     "area": [
@@ -1367,7 +1383,7 @@ export const hamazushi: SushiItem[] = [
     ]
   },
   {
-    "name": "厳選まぐろ中とろ食べ比べ（中とろ・レアステーキ）",
+    "name": "ぶりとろ食べ比べ(活〆ぶりとろ・炙りゆず塩)",
     "price": 319,
     "genre": "至福の一貫",
     "area": [
@@ -1375,15 +1391,7 @@ export const hamazushi: SushiItem[] = [
     ]
   },
   {
-    "name": "天然赤えび食べ比べ（赤えび・炙り塩レモン）",
-    "price": 319,
-    "genre": "至福の一貫",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "天然赤えび食べ比べ（赤えび・レアステーキ）",
+    "name": "ぶりとろ食べ比べ(活〆ぶりとろ・レアステーキ)",
     "price": 319,
     "genre": "至福の一貫",
     "area": [
@@ -2191,27 +2199,31 @@ export const hamazushi: SushiItem[] = [
     ]
   },
   {
-    "name": "しめさば おろし盛り",
-    "price": 176,
-    "genre": "地域限定",
-    "area": [
-      "北海道"
-    ]
-  },
-  {
-    "name": "炙りしめさば おろし盛り",
-    "price": 176,
-    "genre": "地域限定",
-    "area": [
-      "北海道"
-    ]
-  },
-  {
     "name": "光り物三種盛りあじ・とろいわし・しめさば",
     "price": 231,
     "genre": "地域限定",
     "area": [
       "北海道"
+    ]
+  },
+  {
+    "name": "ほっき貝(カナダ産)",
+    "price": 176,
+    "genre": "地域限定",
+    "area": [
+      "北海道",
+      "東北",
+      "関東",
+      "北陸"
+    ]
+  },
+  {
+    "name": "炙りほっき貝ゆず塩(カナダ産)",
+    "price": 176,
+    "genre": "地域限定",
+    "area": [
+      "北海道",
+      "東北"
     ]
   },
   {
@@ -2294,6 +2306,16 @@ export const hamazushi: SushiItem[] = [
     "genre": "地域限定",
     "area": [
       "北海道"
+    ]
+  },
+  {
+    "name": "ゆず塩炙りほっき貝(カナダ産)",
+    "price": 176,
+    "genre": "地域限定",
+    "area": [
+      "北海道",
+      "関東",
+      "北陸"
     ]
   },
   {

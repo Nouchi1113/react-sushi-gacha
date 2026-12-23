@@ -122,14 +122,6 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
-    "name": "カリカリ！骨付きフライドチキン",
-    "price": 280,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
     "name": "カリッと揚げた かりんとう饅頭",
     "price": 240,
     "genre": "フェア商品",
@@ -1020,14 +1012,6 @@ export const sushiro: SushiItem[] = [
   {
     "name": "えびレタスサラダ",
     "price": 320,
-    "genre": "サイドメニュー",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "枝豆",
-    "price": 160,
     "genre": "サイドメニュー",
     "area": [
       "全国"

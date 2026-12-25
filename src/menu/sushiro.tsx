@@ -2,7 +2,31 @@ import type { SushiItem } from './hamazushi'
 
 export const sushiro: SushiItem[] = [
   {
+    "name": "天然インド鮪中とろ",
+    "price": 120,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "アブラガレイ昆布〆の炙り",
+    "price": 120,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
     "name": "あわび1貫",
+    "price": 120,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "地焼うなぎ",
     "price": 120,
     "genre": "フェア商品",
     "area": [
@@ -20,6 +44,14 @@ export const sushiro: SushiItem[] = [
   {
     "name": "半額！特ネタ大とろ",
     "price": 185,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "チーズチーズハンバーグマヨ炙り",
+    "price": 180,
     "genre": "フェア商品",
     "area": [
       "全国"
@@ -50,6 +82,22 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
+    "name": "漬け本鮪赤身 いぶりがっこクリームチーズ",
+    "price": 270,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "ヒマラヤ岩塩で味わう 活〆千年鯛",
+    "price": 270,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
     "name": "天然キンキの炙り食べ比べ",
     "price": 370,
     "genre": "フェア商品",
@@ -66,8 +114,40 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
+    "name": "天然車えび食べ比べ",
+    "price": 370,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "ヒマラヤ岩塩 国産ほたて貝柱の油霜",
+    "price": 370,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "店内漬け 天然いくら包み",
+    "price": 370,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
     "name": "天然本鮪7貫盛り",
     "price": 310,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "コク深 鯛だし醤油ラーメン",
+    "price": 480,
     "genre": "フェア商品",
     "area": [
       "全国"
@@ -92,22 +172,6 @@ export const sushiro: SushiItem[] = [
   {
     "name": "カリッと揚げた かりんとう饅頭",
     "price": 240,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "果肉そのまマンゴーアイスバー",
-    "price": 200,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "濃密ソルティナッツショコラパフェ",
-    "price": 620,
     "genre": "フェア商品",
     "area": [
       "全国"
@@ -442,30 +506,6 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
-    "name": "こだわりハンバーグにぎり",
-    "price": 180,
-    "genre": "にぎり",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "こだわりチーズハンバーグにぎり",
-    "price": 180,
-    "genre": "にぎり",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "特ネタ中とろ",
-    "price": 190,
-    "genre": "にぎり",
-    "area": [
-      "全国"
-    ]
-  },
-  {
     "name": "マーラー風かつおたたき揚げネギ添え",
     "price": 190,
     "genre": "にぎり",
@@ -523,14 +563,6 @@ export const sushiro: SushiItem[] = [
   },
   {
     "name": "えんがわ",
-    "price": 190,
-    "genre": "にぎり",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "大えび",
     "price": 190,
     "genre": "にぎり",
     "area": [
@@ -628,14 +660,6 @@ export const sushiro: SushiItem[] = [
   {
     "name": "国産ほたて貝柱",
     "price": 370,
-    "genre": "にぎり",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "ぷちローセット",
-    "price": 700,
     "genre": "にぎり",
     "area": [
       "全国"
@@ -1269,14 +1293,6 @@ export const sushiro: SushiItem[] = [
     "name": "懐かしのメロンシャーベット",
     "price": 160,
     "genre": "デザート",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "すし10種盛り＋茶碗蒸し",
-    "price": 870,
-    "genre": "ランチ",
     "area": [
       "全国"
     ]

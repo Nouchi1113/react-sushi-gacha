@@ -18,32 +18,8 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
-    "name": "あわび1貫",
-    "price": 120,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
     "name": "地焼うなぎ",
     "price": 120,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "生本ずわい蟹",
-    "price": 160,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "半額！特ネタ大とろ",
-    "price": 185,
     "genre": "フェア商品",
     "area": [
       "全国"
@@ -98,14 +74,6 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
-    "name": "天然キンキの炙り食べ比べ",
-    "price": 370,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
     "name": "国産ほたて貝柱食べ比べ",
     "price": 370,
     "genre": "フェア商品",
@@ -131,6 +99,14 @@ export const sushiro: SushiItem[] = [
   },
   {
     "name": "店内漬け 天然いくら包み",
+    "price": 370,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "神戸牛ローストビーフにぎり",
     "price": 370,
     "genre": "フェア商品",
     "area": [
@@ -170,8 +146,16 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
-    "name": "カリッと揚げた かりんとう饅頭",
-    "price": 240,
+    "name": "デカえび天うどん",
+    "price": 480,
+    "genre": "フェア商品",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "国産やわらかイカの唐揚げ",
+    "price": 340,
     "genre": "フェア商品",
     "area": [
       "全国"
@@ -196,38 +180,6 @@ export const sushiro: SushiItem[] = [
   {
     "name": "まぜまぜ！ プレミアムショコラッペ",
     "price": 490,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "第2弾 可哀想に！コラボピック付き たまごサラダ軍艦",
-    "price": 210,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "第2弾 可哀想に！コラボピック付き サーモン明太マヨチーズ炙り",
-    "price": 250,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "可哀想に！コラボミニチャーム付き ねぎまぐろ手巻き",
-    "price": 490,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "可哀想に！コラボミニチャーム付き ホワイトチョコアイスエクレア",
-    "price": 510,
     "genre": "フェア商品",
     "area": [
       "全国"
@@ -658,6 +610,22 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
+    "name": "特ネタ大とろ",
+    "price": 370,
+    "genre": "にぎり",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "特ネタ大とろ焦がし醤油",
+    "price": 370,
+    "genre": "にぎり",
+    "area": [
+      "全国"
+    ]
+  },
+  {
     "name": "国産ほたて貝柱",
     "price": 370,
     "genre": "にぎり",
@@ -914,14 +882,6 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
-    "name": "えび天うどん",
-    "price": 390,
-    "genre": "サイドメニュー",
-    "area": [
-      "全国"
-    ]
-  },
-  {
     "name": "あおさと海苔の味噌汁",
     "price": 250,
     "genre": "サイドメニュー",
@@ -996,14 +956,6 @@ export const sushiro: SushiItem[] = [
   {
     "name": "どんぶりポテト",
     "price": 420,
-    "genre": "サイドメニュー",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "赤いかの唐揚げ",
-    "price": 390,
     "genre": "サイドメニュー",
     "area": [
       "全国"
@@ -1244,6 +1196,14 @@ export const sushiro: SushiItem[] = [
   {
     "name": "カタラーナアイスブリュレ",
     "price": 300,
+    "genre": "デザート",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "ホワイトチョコアイスエクレア",
+    "price": 190,
     "genre": "デザート",
     "area": [
       "全国"

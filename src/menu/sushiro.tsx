@@ -2,38 +2,6 @@ import type { SushiItem } from './hamazushi'
 
 export const sushiro: SushiItem[] = [
   {
-    "name": "天然インド鮪中とろ",
-    "price": 120,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "アブラガレイ昆布〆の炙り",
-    "price": 120,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "地焼うなぎ",
-    "price": 120,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "チーズチーズハンバーグマヨ炙り",
-    "price": 180,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
     "name": "九州産 そでいか",
     "price": 190,
     "genre": "フェア商品",
@@ -58,47 +26,7 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
-    "name": "漬け本鮪赤身 いぶりがっこクリームチーズ",
-    "price": 270,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "ヒマラヤ岩塩で味わう 活〆千年鯛",
-    "price": 270,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
     "name": "国産ほたて貝柱食べ比べ",
-    "price": 370,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "天然車えび食べ比べ",
-    "price": 370,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "ヒマラヤ岩塩 国産ほたて貝柱の油霜",
-    "price": 370,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "店内漬け 天然いくら包み",
     "price": 370,
     "genre": "フェア商品",
     "area": [
@@ -116,14 +44,6 @@ export const sushiro: SushiItem[] = [
   {
     "name": "天然本鮪7貫盛り",
     "price": 310,
-    "genre": "フェア商品",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "コク深 鯛だし醤油ラーメン",
-    "price": 480,
     "genre": "フェア商品",
     "area": [
       "全国"
@@ -194,6 +114,14 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
+    "name": "サーモン",
+    "price": 130,
+    "genre": "にぎり",
+    "area": [
+      "全国"
+    ]
+  },
+  {
     "name": "赤えび",
     "price": 130,
     "genre": "にぎり",
@@ -203,6 +131,14 @@ export const sushiro: SushiItem[] = [
   },
   {
     "name": "えび",
+    "price": 130,
+    "genre": "にぎり",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "いか",
     "price": 130,
     "genre": "にぎり",
     "area": [
@@ -251,6 +187,22 @@ export const sushiro: SushiItem[] = [
   },
   {
     "name": "えび＋サーモン",
+    "price": 130,
+    "genre": "にぎり",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "サーモン＋いか",
+    "price": 130,
+    "genre": "にぎり",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "えび＋いか",
     "price": 130,
     "genre": "にぎり",
     "area": [
@@ -307,6 +259,14 @@ export const sushiro: SushiItem[] = [
   },
   {
     "name": "えびアボカド",
+    "price": 150,
+    "genre": "にぎり",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "いか塩レモン",
     "price": 150,
     "genre": "にぎり",
     "area": [
@@ -387,6 +347,14 @@ export const sushiro: SushiItem[] = [
   },
   {
     "name": "炙りえびバター醤油",
+    "price": 160,
+    "genre": "にぎり",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "えび天にぎり",
     "price": 160,
     "genre": "にぎり",
     "area": [

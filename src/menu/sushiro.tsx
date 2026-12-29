@@ -338,6 +338,14 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
+    "name": "炙り赤えびバター醤油",
+    "price": 160,
+    "genre": "にぎり",
+    "area": [
+      "全国"
+    ]
+  },
+  {
     "name": "グリルチキン",
     "price": 150,
     "genre": "にぎり",
@@ -371,14 +379,6 @@ export const sushiro: SushiItem[] = [
   },
   {
     "name": "炙りサーモンバター醤油",
-    "price": 160,
-    "genre": "にぎり",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "炙り赤えびバター醤油",
     "price": 160,
     "genre": "にぎり",
     "area": [
@@ -610,23 +610,15 @@ export const sushiro: SushiItem[] = [
     ]
   },
   {
-    "name": "特ネタ大とろ",
-    "price": 370,
-    "genre": "にぎり",
-    "area": [
-      "全国"
-    ]
-  },
-  {
-    "name": "特ネタ大とろ焦がし醤油",
-    "price": 370,
-    "genre": "にぎり",
-    "area": [
-      "全国"
-    ]
-  },
-  {
     "name": "国産ほたて貝柱",
+    "price": 370,
+    "genre": "にぎり",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "特ネタ大とろ",
     "price": 370,
     "genre": "にぎり",
     "area": [
@@ -636,6 +628,14 @@ export const sushiro: SushiItem[] = [
   {
     "name": "じぶんでつくローセット",
     "price": 600,
+    "genre": "にぎり",
+    "area": [
+      "全国"
+    ]
+  },
+  {
+    "name": "特ネタ大とろ焦がし醤油",
+    "price": 370,
     "genre": "にぎり",
     "area": [
       "全国"
